@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="472" viewBox="0 0 980 472">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0d1117"/>
+    <stop offset="100%" stop-color="#111827"/>
+  </linearGradient>
+</defs>
+<rect width="980" height="472" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+<rect width="980" height="44" rx="12" fill="#161b22"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+<circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+<circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<text x="490" y="27" text-anchor="middle" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">HOMER v1.0.0 — Autonomous Smart Contract Security &amp; EVM Defense HUD</text>
+<text x="24" y="78" fill="#58a6ff" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">$ python3 -m homer.cli contracts/</text>
+<text x="24" y="102" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+<text x="24" y="126" fill="#f0883e" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> HOMER v1.0.0 | SMART CONTRACT SECURITY &amp; EVM REENTRANCY DEFENSE ENGINE</text>
+<text x="24" y="150" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> Author: Mr. Girish Ramesh Kukreja | Cybersecurity Researcher</text>
+<text x="24" y="174" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+<text x="24" y="198" fill="#3fb950" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> [+] Loaded 4 Static &amp; Symbolic EVM Security Engines:</text>
+<text x="24" y="222" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     -&gt; ReentrancySentinel       (SWC-107 / Checks-Effects-Interactions)</text>
+<text x="24" y="246" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     -&gt; FlashloanGuard           (DEFI-ORACLE-01 / AMM Spot Price Skew)</text>
+<text x="24" y="270" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     -&gt; AccessControlAuditor     (SWC-115 tx.origin / SWC-105 Proxy Init)</text>
+<text x="24" y="294" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     -&gt; IntegerOverflowSentinel  (SWC-101 unchecked / ERC-4626 Inflation)</text>
+<text x="24" y="318" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">--------------------------------------------------------------------------</text>
+<text x="24" y="342" fill="#79c0ff" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> Target Suite: contracts/ (3 Solidity Contracts Audited)</text>
+<text x="24" y="366" fill="#ff7b72" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">   1. VulnerableBank.sol   -&gt; Score:  35/100  |  Gate: BLOCKED</text>
+<text x="24" y="390" fill="#ff7b72" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">   2. LendingPool.sol      -&gt; Score:  45/100  |  Gate: BLOCKED</text>
+<text x="24" y="414" fill="#d29922" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">   3. VaultERC4626.sol     -&gt; Score:  78/100  |  Gate: PASS (WARN)</text>
+<text x="24" y="438" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0d1117"/>
+    <stop offset="100%" stop-color="#111827"/>
+  </linearGradient>
+</defs>
+<rect width="980" height="520" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+<rect width="980" height="44" rx="12" fill="#161b22"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+<circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+<circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<text x="490" y="27" text-anchor="middle" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">HOMER — ReentrancySentinel (SWC-107) &amp; AccessControlAuditor</text>
+<text x="24" y="78" fill="#58a6ff" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">$ python3 -m homer.cli contracts/VulnerableBank.sol</text>
+<text x="24" y="102" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+<text x="24" y="126" fill="#f0883e" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> HOMER v1.0.0 | SMART CONTRACT SECURITY AUDIT: VulnerableBank.sol</text>
+<text x="24" y="150" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+<text x="24" y="174" fill="#ff7b72" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> Score: 35/100  |  Rating: CCC (HIGH RISK)  |  Gate: BLOCKED</text>
+<text x="24" y="198" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">--------------------------------------------------------------------------</text>
+<text x="24" y="222" fill="#ff7b72" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> [1] [CRITICAL] SWC-107 - CEI Violation &amp; Reentrancy Risk in `withdraw()`</text>
+<text x="24" y="246" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Line: 20 (External call at line 18 precedes state write)</text>
+<text x="24" y="270" fill="#3fb950" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Fix:  Apply Checks-Effects-Interactions &amp; add `nonReentrant` modifier.</text>
+<text x="24" y="294" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"></text>
+<text x="24" y="318" fill="#d29922" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> [2] [HIGH] SWC-115 - Authorization via `tx.origin` (Phishing Vector)</text>
+<text x="24" y="342" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Line: 24 (`require(tx.origin == owner)` hijackable by proxy call)</text>
+<text x="24" y="366" fill="#3fb950" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Fix:  Replace `tx.origin` with `msg.sender` and role-based access.</text>
+<text x="24" y="390" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"></text>
+<text x="24" y="414" fill="#ff7b72" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> [3] [CRITICAL] SWC-106 - Unprotected `selfdestruct` Primitive</text>
+<text x="24" y="438" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Line: 25 (Permanent contract destruction / Ether drain risk)</text>
+<text x="24" y="462" fill="#3fb950" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Fix:  Remove `selfdestruct` (EIP-6780) or gate behind timelock.</text>
+<text x="24" y="486" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+</svg>

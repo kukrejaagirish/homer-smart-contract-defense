@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0d1117"/>
+    <stop offset="100%" stop-color="#111827"/>
+  </linearGradient>
+</defs>
+<rect width="980" height="520" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
+<rect width="980" height="44" rx="12" fill="#161b22"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+<circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+<circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<text x="490" y="27" text-anchor="middle" fill="#8b949e" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="bold">HOMER — FlashloanGuard (DEFI-ORACLE-01) &amp; Proxy Initializer Audit</text>
+<text x="24" y="78" fill="#58a6ff" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">$ python3 -m homer.cli contracts/LendingPool.sol</text>
+<text x="24" y="102" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+<text x="24" y="126" fill="#f0883e" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> HOMER v1.0.0 | SMART CONTRACT SECURITY AUDIT: LendingPool.sol</text>
+<text x="24" y="150" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+<text x="24" y="174" fill="#ff7b72" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> Score: 45/100  |  Rating: CCC (HIGH RISK)  |  Gate: BLOCKED</text>
+<text x="24" y="198" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">--------------------------------------------------------------------------</text>
+<text x="24" y="222" fill="#ff7b72" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> [1] [CRITICAL] SWC-105 - Unprotected Proxy `initialize()` Function</text>
+<text x="24" y="246" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Line: 17 (Public/external `initialize()` lacks `initializer` modifier)</text>
+<text x="24" y="270" fill="#3fb950" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Fix:  Add OpenZeppelin `initializer` &amp; `_disableInitializers()`.</text>
+<text x="24" y="294" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"></text>
+<text x="24" y="318" fill="#d29922" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> [2] [HIGH] DEFI-ORACLE-01 - UniswapV2 Spot getReserves() Price Calculation</text>
+<text x="24" y="342" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Line: 22 (Manipulable within single atomic flashloan transaction)</text>
+<text x="24" y="366" fill="#3fb950" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Fix:  Replace spot reserves with Chainlink AggregatorV3 / TWAP.</text>
+<text x="24" y="390" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"></text>
+<text x="24" y="414" fill="#d29922" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve"> [3] [HIGH] DEFI-ORACLE-01 - UniswapV3 Spot slot0() Tick Price Read</text>
+<text x="24" y="438" fill="#c9d1d9" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Line: 27 (`slot0()` spot tick manipulable via single-block swap)</text>
+<text x="24" y="462" fill="#3fb950" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">     Fix:  Use UniswapV3 `observe()` time-weighted average price (TWAP).</text>
+<text x="24" y="486" fill="#30363d" font-family="DejaVu Sans Mono, monospace" font-size="13.5" xml:space="preserve">==========================================================================</text>
+</svg>
